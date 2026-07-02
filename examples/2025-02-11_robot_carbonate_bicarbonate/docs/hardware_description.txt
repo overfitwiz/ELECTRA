@@ -1,0 +1,47 @@
+# Positioning system:
+1. FDM 3D printer Ender 2-pro
+https://www.creality3dofficial.com/fr/products/creality-ender-2-3d-printer?sca_ref=112256.BGKNGt33WY&srsltid=AfmBOooScfkk1mPuxvytiNhZsybu62RDl1Q8Pvmrr5Gp4_c0AjQJwxpA
+
+# Mixing system
+1. Peristaltic pump
+https://www.amazon.fr/dp/B07XTGCHJC/ref=sspa_dk_detail_2?psc=1&pd_rd_i=B07XTGCHJC&pd_rd_w=8wayQ&content-id=amzn1.sym.d28e3d6a-4412-4be7-a4f8-1c4a85ce86d9&pf_rd_p=d28e3d6a-4412-4be7-a4f8-1c4a85ce86d9&pf_rd_r=CJCFN1SCBFEPCEV4S82F&pd_rd_wg=2FWDY&pd_rd_r=b90c11bc-4dd4-4f27-bb07-4efcd49956b4&aref=dlmEMn5qwW&sp_csd=d2lkZ2V0TmFtZT1zcF9kZXRhaWw
+Pumps 3x5 - big
+Pumps 1x3 - small
+
+
+2. Pump rack
+STL ready for FDM 3D printing included in the docs
+
+3. Arduino Uno
+https://www.amazon.fr/Arduino-A000066-M%C3%A9moire-flash-32/dp/B008GRTSV6/ref=asc_df_B008GRTSV6?mcid=0b3b09a776cf3fd3a8d325c5b247eaa4&tag=googshopfr-21&linkCode=df0&hvadid=701440269268&hvpos=&hvnetw=g&hvrand=12148334524776026322&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9056567&hvtargid=pla-457497319401&psc=1&hvocijid=12148334524776026322-B008GRTSV6-&hvexpln=0
+NOTE: INSTALL FIRMATA ON ARDUINO
+
+4. Silicone tubes - Ensure compatibility with chosen pumps
+https://www.amazon.fr/silicone-iMeistek-flexibles-alimentaire-transmission/dp/B0CMQJDJ2H/ref=asc_df_B0CMQJDJ2H?mcid=14ee3d189bd837638469492bedb8ff25&tag=googshopfr-21&linkCode=df0&hvadid=782202087245&hvpos=&hvnetw=g&hvrand=6008327443404280940&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9056567&hvtargid=pla-2450147623344&psc=1&hvocijid=6008327443404280940-B0CMQJDJ2H-&hvexpln=0&hvsb=lupin
+
+5. Jumper Wires to connect arduino and pumps
+https://www.amazon.fr/GTIWUNG-Jumper-Ribbon-Breadboard-Femelle/dp/B08LD6Z84R/ref=asc_df_B08LD6Z84R?mcid=a9ea5d7198603668a52d9e5f3468c568&tag=googshopfr-21&linkCode=df0&hvadid=782202087245&hvpos=&hvnetw=g&hvrand=10389630885860392727&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9056567&hvtargid=pla-2450147623344&hvocijid=10389630885860392727-B08LD6Z84R-&hvexpln=0&hvsb=lupin&th=1
+
+6. Arduino bread board
+https://www.amazon.fr/GTIWUNG-Breadboard-Steckbrett-Elektronik-Solderless/dp/B0CFXYP5SF/ref=asc_df_B0CFXYP5SF?mcid=ed502df1ae0e3acf8e0a41d21d3e3200&tag=googshopfr-21&linkCode=df0&hvadid=701531195495&hvpos=&hvnetw=g&hvrand=4045207528038802873&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9056567&hvtargid=pla-2209894435421&psc=1&hvocijid=4045207528038802873-B0CFXYP5SF-&hvexpln=0
+
+7. Transistor IRFZ44N
+https://fr.farnell.com/infineon/irfz44npbf/transistor-mosfet-canal-n-to-220/dp/8650225?gross_price=true&CMP=KNC-GFR-GEN-SHOPPING-Catch-All&mckv=_dc|pcrid||plid||kword||match||slid||product|8650225|pgrid||ptaid|&gad_source=1&gad_campaignid=19981001659&gclid=Cj0KCQiArt_JBhCTARIsADQZaym3hkw3ymk0Tnlf0heIta08MDWnXYRlYj2_ETfTB3-0w1sGPgpXqoYaAnW3EALw_wcB
+
+## Weight measurement system
+1. Digital Load Cell Weight Sensor
+https://www.amazon.com/ShangHJ-Digital-Weighing-Portable-Electronic/dp/B09VYTQK9G/ref=sr_1_6?dib=eyJ2IjoiMSJ9.t_rvSWshfwRN-4DdLxJODnCC1FnyVfnr5GztXS7HcKxkGcsOsa_gOvBh6fB95wsQl_WPQqigjiTtVzUdrZezs2u0juMAcvfEPQrCGG3ffM5wHrZ7EbBaFAM_bVpbf85L2xymrw6LupEqnGgQAmWr6bUIY3cyjka4h85PV9q1BYjeoePUJVL6slir90abB2kZeTM5QzfRbo6hTHBn1FPnbk27sFHdmriMG0ZfiEd0mYw.RboyhNewSyTwtxh-UNCLzTrKSYp6jO5D4tGC9MaeBog&dib_tag=se&keywords=load%2Bcell&qid=1765281437&sr=8-6&th=1
+
+2. HX711 ADC
+Usuallu bundled with sensor
+
+3. Arduino Uno
+NOTE: INSTALL FIRMATA ON ARDUINO
+
+4. Measuring beaker - palstic 50ml cap, standard one
+
+Potentially, a stearing system can be activated, currently not used and not tested and is unstable  
+
+
+# Cell
+1. CAD model of the cell is included in the docs
